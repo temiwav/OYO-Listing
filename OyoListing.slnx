@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OyoListing.Api/OyoListing.Api.csproj" />
+    <Project Path="src/OyoListing.Application/OyoListing.Application.csproj" />
+    <Project Path="src/OyoListing.Domain/OyoListing.Domain.csproj" />
+    <Project Path="src/OyoListing.Infrastructure/OyoListing.Infrastructure.csproj" />
+    <Project Path="src/OyoListing.Worker/OyoListing.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OyoListing.ArchitectureTests/OyoListing.ArchitectureTests.csproj" />
+    <Project Path="tests/OyoListing.IntegrationTests/OyoListing.IntegrationTests.csproj" />
+    <Project Path="tests/OyoListing.UnitTests/OyoListing.UnitTests.csproj" />
+  </Folder>
+</Solution>

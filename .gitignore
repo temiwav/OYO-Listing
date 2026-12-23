@@ -1,0 +1,101 @@
+# .NET build outputs
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+artifacts/
+publish/
+# Visual Studio and Visual Studio Code
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.iml
+
+# JetBrains Rider / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# .NET local tooling and generated caches
+*.cache
+project.lock.json
+project.fragment.lock.json
+*.nuget.props
+*.nuget.targets
+.msCoverageSourceRootsMapping*
+CoverletSourceRootsMapping*
+
+# User secrets and local machine configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+*.local.json
+*.Local.json
+secrets.json
+secrets.*.json
+
+# Local environment configuration examples remain trackable
+!appsettings.*.example.json
+
+# Logs and temporary files
+*.log
+logs/
+log/
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Test and coverage output
+TestResults/
+test-results/
+coverage/
+coveragereport/
+*.coverage
+*.coveragexml
+*.trx
+*.xml.coverlet
+coverage*.json
+coverage*.xml
+coverage*.info
+
+# Entity Framework / database local artifacts
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.mdf
+*.ldf
+
+# Operating system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Windows installers and binaries that should be downloaded by developers
+Mailpit/mailpit.exe
+Mailpit/*.db
+Mailpit/*.db-shm
+Mailpit/*.db-wal
+
+# Miscellaneous build/test artifacts
+*.nupkg
+*.snupkg
+*.tgz
+*.zip
+*.tar
+*.gz
+*.7z
+*.vsidx
+*.tmp_proj
+*.wpf.tmp/

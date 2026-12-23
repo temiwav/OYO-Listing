@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-OyoListing.Worker-0cd1df02-3def-4362-9412-d8cad2360e35</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OyoListing.Application\OyoListing.Application.csproj" />
+    <ProjectReference Include="..\OyoListing.Infrastructure\OyoListing.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>
+
